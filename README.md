@@ -59,8 +59,8 @@ Stack   Next.js · TypeScript strict · Tailwind CSS · Python · Vitest · Play
 ## 🎓 Formação
 
 - Pós-graduação em Engenharia de Software, Pitágoras Unopar Anhanguera · 2024
-- Especialização em Desenvolvimento Web Full Stack, Pitágoras Unopar Anhanguera · 2024
-- Tecnólogo em Análise e Desenvolvimento de Sistemas, Pitágoras Unopar Anhanguera · 2021–2024
+- Pós-graduação em Desenvolvimento Web Full Stack, Pitágoras Unopar Anhanguera · 2024
+- Tecnólogo em Análise e Desenvolvimento de Sistemas, Pitágoras Unopar Anhanguera · 2021–2023
 
 ---
 
