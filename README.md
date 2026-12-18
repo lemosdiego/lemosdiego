@@ -33,12 +33,17 @@ Blog autoral sobre tecnologia, celulares, games, animes e cultura pop. Eu faço 
 Stack   Next.js · TypeScript · Tailwind CSS · MDX · Cloudflare Pages · Vitest · Playwright
 ```
 
-### [Margem Leilão](LINK_MARGEM_LEILAO) · SaaS · 2025–atual
+### [Margem Leilão](https://margemleilao.com.br) · Buscador · 2026–atual
 
-Plataforma que facilita a busca por imóveis em leilão da Caixa Econômica Federal. Reúne dados públicos, oferece filtros e analisa cada imóvel com um algoritmo próprio, para que qualquer pessoa entenda se o negócio vale a pena antes de dar um lance.
+Buscador de imóveis de leilão e venda direta da Caixa, com páginas por estado e cidade e um blog com guias para quem vai comprar o primeiro imóvel.
+
+- **Site 100% estático** gerado a partir da lista pública da Caixa: sem banco e sem servidor, custo quase zero e aguenta qualquer pico.
+- **Pipeline de dados em Python** (com testes `unittest`) que converte o CSV da Caixa em JSON, e um comando que atualiza, valida e publica.
+- **Checagem de build** para respeitar o limite de arquivos do Cloudflare Pages.
+- **Testes:** Vitest e Playwright no desktop e no celular, rodando no CI.
 
 ```
-Stack   Vite · React · TypeScript · Node.js · Express · PostgreSQL · Prisma · Docker · Vercel
+Stack   Next.js · TypeScript strict · Tailwind CSS · Python · Vitest · Playwright · Cloudflare Pages
 ```
 
 > Serviço independente de consulta a dados públicos. Não tem ligação com a Caixa Econômica Federal.
@@ -47,21 +52,24 @@ Stack   Vite · React · TypeScript · Node.js · Express · PostgreSQL · Prism
 
 ## 📦 Projetos anteriores
 
-**Jobberu** (marketplace de serviços locais) · **E-commerces para PMEs** (painel admin, autenticação, carrinho) · **Landing pages** para pequenos negócios (2022–2024)
+**[Babeloop](https://babeloop.store)** (catálogo de brechó para cliente, Next.js + Prisma) · **[EmprestAi](https://github.com/lemosdiego/EmprestAi-spring-api)** (API de simulação de crédito em Java/Spring Boot com DDD) · **[Jobberu](https://github.com/lemosdiego/jobberu-api)** (marketplace de serviços locais) · **Landing pages** para pequenos negócios
 
 ---
 
 ## 🎓 Formação
 
-- Pós-graduação em Full Stack + Engenharia de Software, UNOPAR · 2024
-- Análise e Desenvolvimento de Sistemas, UNOPAR · 2023
+- Pós-graduação em Engenharia de Software, Pitágoras Unopar Anhanguera · 2024
+- Especialização em Desenvolvimento Web Full Stack, Pitágoras Unopar Anhanguera · 2024
+- Tecnólogo em Análise e Desenvolvimento de Sistemas, Pitágoras Unopar Anhanguera · 2021–2024
 
 ---
 
 ## 📫 Contato
 
+📄 [Baixar currículo (PDF)](https://www.diegolemos.site/curriculo/Washington_Diego_Curriculo.pdf)
+
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/washington-lemos-033177186/)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:w.lemos.dev01@gmail.com)
 [![Qualquerum](https://img.shields.io/badge/-qualquerum.com.br-7B2FBE?style=flat-square&logo=cloudflare&logoColor=white)](https://qualquerum.com.br)
-[![Margem Leilão](https://img.shields.io/badge/-Margem_Leilão-1E8E3E?style=flat-square)](LINK_MARGEM_LEILAO)
-[![Portfólio](https://img.shields.io/badge/-Portfólio-24292F?style=flat-square&logo=netlify&logoColor=white)](https://washingtonlemosdev01.netlify.app/browserfolio)
+[![Margem Leilão](https://img.shields.io/badge/-Margem_Leilão-1E8E3E?style=flat-square)](https://margemleilao.com.br)
+[![Portfólio](https://img.shields.io/badge/-Portfólio-24292F?style=flat-square&logoColor=white)](https://www.diegolemos.site)
